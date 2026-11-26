@@ -99,26 +99,23 @@ body{
     margin: 20px;
     table{
     border-color: orangered;
-    background-color: darkorchid;}
+    background-color: darkorchid;
+    width: 100%;}
     caption{
     background-color: darkorchid;}
 }
 
-.playlist{
-    margin: 20px;
-}
 .playlist-row{
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: stretch;
-    gap: 20px;
     flex-wrap: wrap;
 }
 .track{
     flex: 200px;
     background-color: darkorchid;
-    margin: 15px;
+    margin: 20px;
     border-radius: 10px;
     flex-direction: column;
     align-items: center;
@@ -157,10 +154,10 @@ body{
     flex: 200px;
 }
 @media(max-width: 768px){
-    body {font-size: 18px;}
+    body {font-size: 18px;
     h1, h2, h3{
     font-size: 20px;
-    padding-bottom: 10px;}
+    padding-bottom: 15px;}}
     img {width: 280px; height: 250px;}
     
     .header{
@@ -209,7 +206,7 @@ body{
     .playlist{margin: 10px;}
     .playlist-row{gap: 8px;}
     .track{margin: 0px;
-    p{padding-bottom: 10px;}}
+    p{padding-bottom: 15px;}}
 
     .video{
         margin: 10px;
